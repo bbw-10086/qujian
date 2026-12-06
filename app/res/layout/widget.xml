@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/w_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_vertical"
+    android:padding="11dp"
+    android:background="@drawable/widget_bg">
+
+    <TextView
+        android:id="@+id/w_code"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="没有要取的"
+        android:textSize="21sp"
+        android:textStyle="bold"
+        android:textColor="#131519"
+        android:maxLines="1" />
+
+    <TextView
+        android:id="@+id/w_station"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="1dp"
+        android:text="快递到了会显示在这"
+        android:textSize="11sp"
+        android:textColor="#6B7280"
+        android:maxLines="1" />
+</LinearLayout>

@@ -1,0 +1,18 @@
+# 签名密钥绝对不能上传
+keystore.jks
+*.jks
+*.keystore
+
+# 编译产物
+build/
+*.idsig
+
+# 临时下载目录
+dist/
+
+# 系统垃圾
+.DS_Store
+
+# 安装包走 Release，不进仓库
+*.apk
+*.idsig
